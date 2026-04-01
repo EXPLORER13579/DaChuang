@@ -5,11 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1704f0d2-6623-4fda-8141-364493d801e3" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Dachuang.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Random_information.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Random_information.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,11 +18,26 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/Random_information.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/convert_to_graph.json.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/edges.csv" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/edges_ID.csv" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/edges_time.csv" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/graph.json" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/index..html" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/pyvenv.cfg" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/statistics.txt" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/step3_recommend.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/user_embeddings (1).pt" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/.venv/users.csv" root0="SKIP_INSPECTION" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
@@ -36,14 +49,24 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.Random_information.executor": "Run",
+    "Python.convert_to_graph.json.executor": "Run",
     "Python.generate_data.executor": "Debug",
+    "Python.step3_recommend.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/12616/PycharmProjects/Dachuang"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\12616\PycharmProjects\Dachuang\.venv" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
